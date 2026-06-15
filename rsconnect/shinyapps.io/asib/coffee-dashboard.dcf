@@ -1,0 +1,10 @@
+name: coffee-dashboard
+title:
+username: asib
+account: asib
+server: shinyapps.io
+hostUrl: https://api.shinyapps.io/v1
+appId: 17508640
+bundleId: 12126768
+url: https://asib.shinyapps.io/coffee-dashboard/
+version: 1
